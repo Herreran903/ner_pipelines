@@ -1,12 +1,12 @@
 # NER Model Pipelines
 
 Training and evaluation pipelines for the neural sequence-labelling models behind
-[**MedAI**](https://github.com/Herreran903/medai-backend) — clinical named entity recognition
+[**MedAI**](https://github.com/Herreran903/medai-api) — clinical named entity recognition
 in Spanish, built as an undergraduate thesis at Universidad del Valle.
 
 [![Python](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-Keras-FF6F00.svg?logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
-[![Thesis](https://img.shields.io/badge/thesis-MedAI-E10600.svg)](https://github.com/Herreran903/medai-backend)
+[![Thesis](https://img.shields.io/badge/thesis-MedAI-E10600.svg)](https://github.com/Herreran903/medai-api)
 
 ## Overview
 
@@ -15,7 +15,7 @@ Spanish clinical corpus into a trained sequence tagger, and the utilities used t
 
 The thesis compared four modelling approaches — CRF, BiLSTM, BiLSTM+CRF and a fine-tuned
 transformer — under both strict and partial matching. The winning transformer and the serving
-layer live in [`medai-backend`](https://github.com/Herreran903/medai-backend). **This repository is
+layer live in [`medai-api`](https://github.com/Herreran903/medai-api). **This repository is
 the neural baseline that the transformer had to beat**, kept separate so the comparison stays
 reproducible.
 
@@ -104,7 +104,7 @@ than upgrading TensorFlow independently.
 
 | Repository | What it is |
 |---|---|
-| [`medai-backend`](https://github.com/Herreran903/medai-backend) | FastAPI microservices serving all five trained models, one container each |
+| [`medai-api`](https://github.com/Herreran903/medai-api) | FastAPI microservices serving all five trained models, one container each |
 | [`medai-frontend`](https://github.com/Herreran903/medai-frontend) | Next.js interface — entity highlighting, batch processing, Excel export |
 | [`docs-medai`](https://github.com/Herreran903/docs-medai) | Project documentation |
 
